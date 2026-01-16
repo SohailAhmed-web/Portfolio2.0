@@ -1,0 +1,10 @@
+{
+  "name": "portfolio1-root",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix ./portfolio1 run start",
+    "build": "npm --prefix ./portfolio1 run build",
+    "test": "npm --prefix ./portfolio1 run test"
+  }
+}
