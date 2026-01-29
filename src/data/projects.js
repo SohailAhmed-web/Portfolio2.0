@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    id: 1,
+    title: 'E-Commerce Platform',
+    description: 'A full-featured e-commerce platform with cart, checkout, and payment integration.',
+    technologies: ['React', 'Node.js', 'MongoDB', 'Stripe'],
+    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80',
+    github: 'https://github.com',
+    demo: 'https://demo.com',
+  },
+  {
+    id: 2,
+    title: 'Task Management App',
+    description: 'A collaborative task management application with real-time updates.',
+    technologies: ['React', 'Firebase', 'Tailwind CSS'],
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80',
+    github: 'https://github.com',
+    demo: 'https://demo.com',
+  },
+  {
+    id: 3,
+    title: 'Weather Dashboard',
+    description: 'Real-time weather dashboard with forecasts and interactive maps.',
+    technologies: ['React', 'OpenWeather API', 'Chart.js'],
+    image: 'https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800&q=80',
+    github: 'https://github.com',
+    demo: 'https://demo.com',
+  },
+  {
+    id: 4,
+    title: 'Social Media Dashboard',
+    description: 'Analytics dashboard for social media metrics and insights.',
+    technologies: ['React', 'D3.js', 'Express', 'PostgreSQL'],
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
+    github: 'https://github.com',
+    demo: 'https://demo.com',
+  },
+];
